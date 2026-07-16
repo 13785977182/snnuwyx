@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>张三 | 博士 · 助理教授</title>
+    <!-- 使用优雅的字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        /* ---------- 全局重置与配色 ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #fafafa;
+            color: #1d1d1f;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 3rem 2.5rem;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+            border: 1px solid #f0f0f0;
+        }
+
+        /* ---------- 排版 ---------- */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.2rem;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #6e6e73;
+            margin-bottom: 0.5rem;
+        }
+
+        .affiliation {
+            font-size: 1rem;
+            color: #8e8e93;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #e9e9ed;
+            padding-bottom: 1.5rem;
+        }
+
+        .vision {
+            font-size: 1.05rem;
+            background: #f8f9fc;
+            padding: 1.2rem 1.8rem;
+            border-radius: 14px;
+            border-left: 4px solid #0059b3;
+            margin-bottom: 2rem;
+            color: #1d1d1f;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px solid #e9e9ed;
+        }
+
+        /* ---------- 招聘框 ---------- */
+        .callout {
+            background: #f0f4fe;
+            border-radius: 14px;
+            padding: 1.2rem 1.8rem;
+            margin: 1.5rem 0 2rem 0;
+            border: 1px solid #d9e3f5;
+        }
+        .callout strong {
+            color: #003d7a;
+        }
+
+        /* ---------- 论文列表 ---------- */
+        .pub-item {
+            margin-bottom: 1.4rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px dashed #efefef;
+        }
+        .pub-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .pub-title {
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+        .pub-authors {
+            color: #3a3a3e;
+            font-size: 0.95rem;
+        }
+        .pub-venue {
+            font-size: 0.9rem;
+            color: #8e8e93;
+        }
+        .pub-links {
+            margin-top: 0.3rem;
+        }
+        .pub-links a {
+            display: inline-block;
+            margin-right: 12px;
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: #0059b3;
+            font-weight: 500;
+        }
+        .pub-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- 技术栈 ---------- */
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 12px;
+            margin-top: 6px;
+        }
+        .skill-tags span {
+            background: #f2f2f7;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            color: #1d1d1f;
+        }
+
+        /* ---------- 社交链接 ---------- */
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px 28px;
+            margin-top: 10px;
+        }
+        .social-links a {
+            text-decoration: none;
+            color: #1d1d1f;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .social-links a i {
+            font-size: 1.2rem;
+            width: 1.4rem;
+            text-align: center;
+        }
+        .social-links a:hover {
+            color: #0059b3;
+        }
+
+        /* ---------- 页脚 ---------- */
+        .footer {
+            margin-top: 2.5rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e9e9ed;
+            font-size: 0.9rem;
+            color: #8e8e93;
+            text-align: center;
+        }
+
+        /* ---------- 响应式 ---------- */
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            .vision {
+                padding: 1rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ====== 头部 ====== -->
+    <h1>👋 张 三</h1>
+    <div class="subhead">Ph.D. in Computer Science · 清华大学</div>
+    <div class="affiliation">
+        📅 2025 年 9 月入职 <strong>XX 大学</strong> · 助理教授 / 博士生导师
+    </div>
+
+    <div class="vision">
+        🔬 我的实验室致力于 <strong>融合 可信机器学习 与 智能决策</strong>，
+        构建开放、可复现的 AI 系统，服务于智慧医疗与科学发现。
+    </div>
+
+    <!-- ====== 招聘 ====== -->
+    <div class="callout">
+        <strong>📢 开放合作 &amp; 招生</strong><br />
+        我常年招募 <strong>博士生、硕士生、访问学者</strong> 加入实验室。
+        如果你对 <strong>可解释 AI、多模态推理</strong> 感兴趣，欢迎发送简历与我联系。
+    </div>
+
+    <!-- ====== 代表性论文 ====== -->
+    <h2>📄 代表性论文</h2>
+
+    <div class="pub-item">
+        <div class="pub-title">Towards Explainable Medical Image Diagnosis with Hierarchical Attention</div>
+        <div class="pub-authors"><strong>San Zhang</strong>, Yi Li, Wei Wang</div>
+        <div class="pub-venue">NeurIPS 2024 · <em>Conference on Neural Information Processing Systems</em></div>
+        <div class="pub-links">
+            <a href="#"><i class="fas fa-file-pdf"></i> Paper</a>
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+            <a href="#"><i class="fas fa-database"></i> Dataset</a>
+        </div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-title">Multi-modal Foundation Models for Cross-domain Reasoning</div>
+        <div class="pub-authors"><strong>San Zhang</strong>, Alex Chen, Ming Liu</div>
+        <div class="pub-venue">CVPR 2024 · <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em></div>
+        <div class="pub-links">
+            <a href="#"><i class="fas fa-file-pdf"></i> Paper</a>
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+    </div>
+
+    <div class="pub-item">
+        <div class="pub-title">Robust Representation Learning under Noisy Labels</div>
+        <div class="pub-authors"><strong>San Zhang</strong>, Jun Zhao, Yan Sun</div>
+        <div class="pub-venue">ICML 2023 · <em>International Conference on Machine Learning</em></div>
+        <div class="pub-links">
+            <a href="#"><i class="fas fa-file-pdf"></i> Paper</a>
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+    </div>
+
+    <!-- ====== 技术栈 ====== -->
+    <h2>🛠 核心技能</h2>
+    <div class="skill-tags">
+        <span>Python</span>
+        <span>PyTorch</span>
+        <span>HuggingFace</span>
+        <span>JAX</span>
+        <span>Linux / SLURM</span>
+        <span>Docker</span>
+        <span>LaTeX</span>
+        <span>MATLAB</span>
+        <span>C++</span>
+    </div>
+
+    <!-- ====== 社交链接 ====== -->
+    <h2>📫 联系我</h2>
+    <div class="social-links">
+        <a href="#"><i class="fab fa-google-scholar"></i> Google Scholar</a>
+        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+        <a href="#"><i class="fab fa-x-twitter"></i> Twitter / X</a>
+        <a href="mailto:zhangsan@xx.edu"><i class="fas fa-envelope"></i> zhangsan@xx.edu</a>
+    </div>
+
+    <!-- ====== 页脚 ====== -->
+    <div class="footer">
+        ⭐️ 如果我的工作对你有帮助，欢迎 Star 或引用我们的论文。
+    </div>
+
+</div>
+
+</body>
+</html>
